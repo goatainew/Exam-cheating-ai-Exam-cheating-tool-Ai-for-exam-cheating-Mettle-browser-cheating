@@ -1,0 +1,2 @@
+# Exam-cheating-ai-Exam-cheating-tool-Ai-for-exam-cheating-Mettle-browser-cheating
+GOAT-AI is an AI-powered placement assessment assistant for engineering students. Get AI coding support, technical MCQ practice, aptitude guidance, DSA learning, and debugging assistance for campus and off-campus placements at Accenture, TCS, Infosys, Wipro, Capgemini, Cognizant, and more. Prepare smarter with GOAT-AI! https://goatai.software
